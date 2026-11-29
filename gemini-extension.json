@@ -1,0 +1,21 @@
+{
+  "name": "dittodub",
+  "version": "1.0.0",
+  "description": "Manage DittoDub video dubbing projects, transcripts, YouTube sources, deliverables, and preview-first credit quotes via MCP.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "dittodub": {
+      "httpUrl": "https://mcp.dittodub.com/mcp",
+      "authProviderType": "dynamic_discovery",
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ]
+      }
+    }
+  }
+}
